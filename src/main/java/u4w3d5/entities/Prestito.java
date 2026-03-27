@@ -44,4 +44,8 @@ public class Prestito {
     public LocalDate getDataRestituzioneEffettiva() {
         return dataRestituzioneEffettiva;
     }
+
+    public UUID getId() {
+        return id;
+    }
 }
